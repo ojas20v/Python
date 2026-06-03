@@ -1,0 +1,19 @@
+Sample Questions to ask the Chatbot:
+
+1. What is the summary of "Naruto"?
+2. what about "one piece"?
+3. What is the rating of "Attack on Titan"?
+4. Greetings such as hey or hi.
+5. What is the genre of "Death Note"?
+6. Gojo Satoru's quotes-> question to ask-tell me something funny
+7. Anime recommendations-> question to ask- recommend me a comic anime and then a sad one?
+8. comparision of two animes-> question to ask- compare which is better "Naruto" or "Bleach"?
+9. episode count -> question to ask- how many episodes are there in "jujutsu kaisen"?
+10. episode duration -> question to ask- how long is each episode of "Bleach"?
+11. trivia -> question to ask- tell me a fun fact
+12. anime with highest score -> question to ask- which anime has the highest score?
+13. anime with the score of 10 -> question to ask- what is the score of "Death note"
+14. air date -> question to ask- when did "Baki the Grappler" premiere?
+15. japanese name (the original name) -> question to ask- how do japanese people call "Naruto"
+16. ask about the chatbot itself -> question to ask- what is this chatbot about
+17. fallback responses
